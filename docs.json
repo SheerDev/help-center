@@ -17,22 +17,38 @@
             "group": "Getting started",
             "pages": [
               "get-started/introduction",
-              "get-started/onboarding",
+              "get-started/create-your-account",
+              "get-started/complete-your-profile"
+            ]
+          },
+          {
+            "group": "Connect your accounts",
+            "pages": [
+              "connect/overview",
+              "connect/instagram",
+              "connect/instagram-via-facebook",
+              "connect/tiktok",
+              "connect/youtube"
+            ]
+          },
+          {
+            "group": "Fix connection problems",
+            "pages": [
+              "troubleshooting/connection-status",
+              "troubleshooting/reconnect-your-account",
+              "troubleshooting/instagram-data-not-showing",
+              "troubleshooting/wrong-instagram-account",
+              "troubleshooting/switch-to-professional-account",
+              "troubleshooting/not-receiving-emails-from-instagram"
+            ]
+          },
+          {
+            "group": "Creator tools",
+            "pages": [
               "get-started/create-your-own-mediakit",
               "get-started/create-your-own-report",
               "get-started/upload-content-in-sheer",
               "get-started/trial-reels"
-            ]
-          },
-          {
-            "group": "Account help",
-            "pages": [
-              "essentials/ig-business",
-              "essentials/reconnect-your-account-to-sheer",
-              "essentials/instagram-and-facebook-help",
-              "essentials/connect-instagram-via-ig",
-              "essentials/reenable-instagram-insights",
-              "essentials/not-receiving-emails-from-instagram"
             ]
           },
           {
@@ -84,6 +100,7 @@
               "brand-and-agencies/execute/introduction",
               "brand-and-agencies/execute/campaigns",
               "brand-and-agencies/execute/creators",
+              "brand-and-agencies/execute/creator-connections",
               "brand-and-agencies/execute/content-library",
               "brand-and-agencies/execute/manage-your-organization"
             ]
@@ -118,6 +135,40 @@
       }
     ]
   },
+  "redirects": [
+    {
+      "source": "/get-started/onboarding",
+      "destination": "/get-started/create-your-account"
+    },
+    {
+      "source": "/essentials/connect-instagram-via-ig",
+      "destination": "/connect/instagram"
+    },
+    {
+      "source": "/essentials/instagram-and-facebook-help",
+      "destination": "/connect/instagram-via-facebook"
+    },
+    {
+      "source": "/essentials/reconnect-your-account-to-sheer",
+      "destination": "/troubleshooting/reconnect-your-account"
+    },
+    {
+      "source": "/essentials/reenable-instagram-insights",
+      "destination": "/troubleshooting/instagram-data-not-showing"
+    },
+    {
+      "source": "/re-enable-instagram-insights",
+      "destination": "/troubleshooting/instagram-data-not-showing"
+    },
+    {
+      "source": "/essentials/ig-business",
+      "destination": "/troubleshooting/switch-to-professional-account"
+    },
+    {
+      "source": "/essentials/not-receiving-emails-from-instagram",
+      "destination": "/troubleshooting/not-receiving-emails-from-instagram"
+    }
+  ],
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
@@ -126,18 +177,18 @@
     "links": [
       {
         "label": "Further assistance?",
-        "href": "mailto:support@sheer.dk"
+        "href": "mailto:support@usesheer.com"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Get Started",
-      "href": "https://sheer.dk/talents"
+      "href": "https://www.usesheer.com/solutions/creators"
     }
   },
   "footer": {
     "socials": {
-      "website": "https://sheer.dk",
+      "website": "https://www.usesheer.com",
       "github": "https://github.com/SheerDev/",
       "linkedin": "https://www.linkedin.com/company/sheer-dk/"
     }
