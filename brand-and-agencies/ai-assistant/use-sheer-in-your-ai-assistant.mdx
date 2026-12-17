@@ -1,0 +1,119 @@
+---
+title: "Use Sheer in Claude or ChatGPT"
+description: "Connect your AI assistant to Sheer, then ask it in plain language to find creators, check a campaign or read a report."
+---
+
+Connect Sheer to Claude or ChatGPT and ask for what you need instead of clicking your way to it. The assistant looks it up in Sheer, answers with the numbers, and links back to the page in Sheer they come from.
+
+<Info>
+  Assistant access is part of selected plans. To have it added to your organization, email [support@usesheer.com](mailto:support@usesheer.com).
+</Info>
+
+## Connect your assistant
+
+It takes about two minutes. You need one thing, Sheer's connector address:
+
+```text Connector address
+https://mcp.usesheer.com/mcp
+```
+
+Pick your assistant:
+
+<Tabs>
+  <Tab title="Claude">
+    <Steps>
+      <Step title="Add Sheer as a connector">
+        Open **Settings**, then **Connectors**, and click **Add custom connector**. Name it **Sheer**, paste `https://mcp.usesheer.com/mcp` as the address and click **Add**.
+      </Step>
+      <Step title="Connect and approve">
+        Click **Connect**. Claude sends you to Sheer. Check that the email and organization are right, then click **Approve**.
+      </Step>
+      <Step title="Try it">
+        Ask Claude: "List my brands in Sheer."
+      </Step>
+    </Steps>
+
+    On a Team or Enterprise plan, an owner adds the connector for the organization first. Each member then clicks **Connect** and signs in with their own Sheer account.
+  </Tab>
+  <Tab title="ChatGPT">
+    <Steps>
+      <Step title="Add Sheer as an MCP server">
+        Open **Plugins**, click **Add**, then **Add custom MCP server**. Name it **Sheer** and paste `https://mcp.usesheer.com/mcp` as the address.
+      </Step>
+      <Step title="Connect and approve">
+        ChatGPT sends you to Sheer. Check that the email and organization are right, then click **Approve**.
+      </Step>
+      <Step title="Try it">
+        Ask ChatGPT: "List my brands in Sheer."
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Claude Code">
+    <Steps>
+      <Step title="Add Sheer">
+        Run this in a terminal:
+
+        ```bash
+        claude mcp add --transport http sheer https://mcp.usesheer.com/mcp
+        ```
+      </Step>
+      <Step title="Connect and approve">
+        Start Claude Code, type `/mcp`, choose **sheer** and authenticate. Check that the email and organization are right, then click **Approve**.
+      </Step>
+      <Step title="Try it">
+        Ask: "List my brands in Sheer."
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## What you can ask
+
+Write the way you would to a colleague.
+
+<CardGroup cols={2}>
+  <Card title="Find creators" icon="magnifying-glass">
+    "Find Danish food creators on Instagram with 10k to 100k followers and a mostly female audience."
+  </Card>
+  <Card title="Look into a creator" icon="user">
+    "Show me the audience of @rasmusbrohave by country and age."
+  </Card>
+  <Card title="Check a campaign" icon="list-check">
+    "Who on the Spring launch campaign still has to connect their account?"
+  </Card>
+  <Card title="Read a report" icon="chart-simple">
+    "How did the Spring launch campaign perform? Give me reach, views and interactions per creator."
+  </Card>
+</CardGroup>
+
+<Tip>
+  If the assistant answers from general knowledge instead of looking in Sheer, mention Sheer in your question: "Search Sheer for…".
+</Tip>
+
+## Good to know
+
+- **It sees what you see.** The assistant has the same access as you have in Sheer, and nothing more.
+- **Some requests use credits.** Public searches and full reports on public profiles use your organization's credits, just like in Sheer. The assistant asks before it spends one. Everything else is free.
+
+## Disconnect an assistant
+
+In Sheer, open **User settings**, then [Connected apps](https://app.usesheer.com/settings/sheer_user/connected_apps), and click **Disconnect** next to the assistant. It loses access at once, and you can connect it again whenever you like.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Sheer says my organization does not have access">
+    Your plan doesn't include assistant access yet. Check that you're signed in to the right Sheer account, then email [support@usesheer.com](mailto:support@usesheer.com).
+  </Accordion>
+  <Accordion title="The approval screen shows the wrong organization">
+    Click **Deny**. Switch to the right organization in Sheer, then connect again from your assistant.
+  </Accordion>
+  <Accordion title="The assistant says I do not have access, or finds nothing">
+    Open the brand, campaign or report in Sheer. If you can't open it there either, ask an admin of the brand to give you access.
+  </Accordion>
+  <Accordion title="The assistant asks me to sign in again">
+    Connections expire when they haven't been used for a while. Sign in and approve again. Nothing else is lost.
+  </Accordion>
+</AccordionGroup>
+
+Still stuck? Email [support@usesheer.com](mailto:support@usesheer.com).
