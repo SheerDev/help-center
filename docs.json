@@ -143,6 +143,10 @@
   },
   "redirects": [
     {
+      "source": "/privacy-data/privacy",
+      "destination": "https://www.usesheer.com/privacy-policy"
+    },
+    {
       "source": "/get-started/onboarding",
       "destination": "/get-started/create-your-account"
     },
