@@ -188,6 +188,18 @@
             "pages": [
               "talent-management/creator-resources/introduction"
             ]
+          },
+          {
+            "group": "AI assistant",
+            "pages": [
+              "talent-management/ai-assistant/use-sheer-in-your-ai-assistant"
+            ]
+          },
+          {
+            "group": "Frequently Asked Questions",
+            "pages": [
+              "talent-management/frequently-asked-questions/sheer-faq"
+            ]
           }
         ]
       }
