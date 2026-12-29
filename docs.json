@@ -125,12 +125,68 @@
       {
         "dropdown": "Talent Management",
         "icon": "people-roof",
-        "hidden": true,
         "groups": [
           {
             "group": "Sheer Help Center",
             "pages": [
               "Talent-management/introduction"
+            ]
+          },
+          {
+            "group": "Getting started",
+            "pages": [
+              "talent-management/introduction",
+              "talent-management/manage-your-organization",
+              "talent-management/onboard-your-creators"
+            ]
+          },
+          {
+            "group": "Manage your roster",
+            "pages": [
+              "talent-management/roster/introduction",
+              "talent-management/roster/creator-profiles",
+              "talent-management/roster/creator-connection-status",
+              "talent-management/roster/verified-creators",
+              "talent-management/roster/search-posts",
+              "talent-management/roster/campaigns"
+            ]
+          },
+          {
+            "group": "Mediakits",
+            "pages": [
+              "talent-management/mediakits/introduction",
+              "talent-management/mediakits/create-a-mediakit",
+              "talent-management/mediakits/customize-a-mediakit",
+              "talent-management/mediakits/understand-your-mediakit",
+              "talent-management/mediakits/share-a-mediakit"
+            ]
+          },
+          {
+            "group": "Report",
+            "pages": [
+              "talent-management/report/introduction",
+              "talent-management/report/create-a-creator-report",
+              "talent-management/report/customize-a-report",
+              "talent-management/report/track-posts-automatically",
+              "talent-management/report/understand-performance",
+              "talent-management/report/campaign-reports",
+              "talent-management/report/share-and-download-reports"
+            ]
+          },
+          {
+            "group": "Content Library",
+            "pages": [
+              "talent-management/content-library/introduction",
+              "talent-management/content-library/upload-content",
+              "talent-management/content-library/manage-your-content",
+              "talent-management/content-library/organize-content",
+              "talent-management/content-library/usage-rights-and-download"
+            ]
+          },
+          {
+            "group": "Creator resources",
+            "pages": [
+              "talent-management/creator-resources/introduction"
             ]
           }
         ]
